@@ -1,5 +1,11 @@
 # deepagents
 
+## 1.9.1
+
+### Patch Changes
+
+- [#442](https://github.com/langchain-ai/deepagentsjs/pull/442) [`e90171a`](https://github.com/langchain-ai/deepagentsjs/commit/e90171abe4bcc76767246be470a7b17b94692f41) Thanks [@christian-bromann](https://github.com/christian-bromann)! - fix(deepagents): closer align store backend with Python
+
 ## 1.9.0
 
 ### Minor Changes
